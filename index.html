@@ -1075,7 +1075,7 @@
             '肌質改善３回コース': 120,
             // 新規メニュー
             '今こそおすすめ！生プラセンタ': 120,
-            '炭酸パック': 120,
+            '2トーンアップツヤ肌炭酸パック': 120,
             '毛穴のお悩み改善スペシャルケア': 120,
             // 2回目以降メニュー
             'スタンダード': 120,
@@ -1378,7 +1378,7 @@
                 selectedMenuTime = 120;
                 treatmentText.innerHTML = `<div style="text-align: right;"><strong>料金：<span style="color: red;">16,600円（税込）</span></strong></div>`;
             } else if (treatmentId === 'treatment_tansan_new') {
-                // 新規②：炭酸パック（所要時間120分）
+                // 新規②：2トーンアップツヤ肌炭酸パック（所要時間120分）
                 selectedMenuTime = 120;
                 treatmentText.innerHTML = `<div style="text-align: right;"><strong>料金：<span style="color: red;">18,000円（税込）</span></strong></div>`;
             } else if (treatmentId === 'treatment_keana_special_new') {
@@ -1511,7 +1511,7 @@
                 // 初回のメニュー
                 menuHtml = `
             <button type="button" onclick="selectSymptom(this, 'treatment_placenta_new')" data-price="16600">今こそおすすめ！生プラセンタ</button>
-            <button type="button" onclick="selectSymptom(this, 'treatment_tansan_new')" data-price="18000">炭酸パック</button>
+            <button type="button" onclick="selectSymptom(this, 'treatment_tansan_new')" data-price="18000">2トーンアップツヤ肌炭酸パック</button>
             <button type="button" onclick="selectSymptom(this, 'treatment_keana_special_new')" data-price="11000">毛穴のお悩み改善スペシャルケア</button>
         `;
                 // 初回はオプション非表示
